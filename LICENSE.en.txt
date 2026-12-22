@@ -1,0 +1,34 @@
+Learn and Answer License · Draft 0.1
+LicenseRef-LAA-0.1 · English translation for reference
+The copyright holder and year appear in the notice accompanying the Work.
+
+1. Permission and notices
+The “Work” means the protected portions of code, documentation, research, datasets and other materials that the rights holder expressly releases under this license and has authority to license.
+Subject to the following conditions, anyone obtaining the Work may, worldwide, without charge, on a nonexclusive basis and for the term of copyright, use, copy, modify, merge, publish, distribute, sublicense and sell the Work, and permit others to do so.
+All copies or substantial portions of the Work must retain the original copyright notice and this license in full. A sublicense cannot remove these conditions from the original Work. Acts lawful without permission and rights obtained separately are unaffected.
+
+2. What counts as learning
+To rely on this license to copy or adapt the Work for model training, the trainer must first expressly accept this license and keep a record of acceptance. Without that acceptance and record, no such permission is granted. The obligations below arise when the trainer, directly or through a contractor, actually uses the Work or a substantial portion of it for pretraining, continued training or fine-tuning. No one need show that a particular answer came from a particular line of code. Mere collection, temporary input or retrieval without training creates no duty to answer.
+
+3. Who must answer
+When a trainer or a downstream party that has assumed these terms offers a question-answering service based on the trained model, directly or through a contractor, it owes the duty to answer to every authorized user of the service. This also applies to fine-tuned, merged or distilled versions that retain the relevant capabilities.
+Before transferring the trained model to an independent recipient, the trainer must secure the recipient’s assumption of this section and the following obligations in a written or electronic agreement. The same applies to onward transfers. Outsourcing, transfer or renaming must not be used to evade the obligations. There is no duty to create a question-answering service.
+
+4. What counts as an answer
+Whenever the Work can materially help answer a specific question, the provider must give a relevant, useful answer to the best of its ability on the usual terms of service. Questions may concern principles, use, modification, troubleshooting or analogous implementations. The user need not name the project.
+Even a single unjustified refusal violates this license. Empty boilerplate, deliberate evasion and irrelevant links alone count as refusal. Internal policy, protecting a competitive advantage or the user building a competing product do not, on their own, justify refusal.
+
+5. Limits on refusal
+Refusal is permitted only to the extent necessary to comply with applicable law, protect privacy, meet confidentiality obligations, respect third-party rights or prevent specific, reasonably foreseeable material harm. To the extent permitted, the provider must explain the specific reason, answer the remaining parts and offer a safe alternative where feasible.
+If the provider genuinely lacks knowledge or information, or faces a technical fault, it must say so honestly and give what it knows, identify missing information or explain how to retry. Fabrication and feigned inability are prohibited. Accuracy is not guaranteed. No disclosure of weights, internal reasoning or secrets is required. The provider must not impose special fees or access barriers targeting related questions.
+
+6. Verification
+The trainer must record the Work version, training use and model identifier and retain the records for three years after the last of the relevant training, distribution and service activities ends. Trainers and providers must publish a review channel. Users or rights holders may submit the question, answer, time, visible version and evidence of relevance. Record holders must cooperate in verification, with redaction or confidential independent review where appropriate.
+
+7. Cure and consequences
+The party receiving a verifiable review request must explain its findings and grounds within 15 days. For an unjustified refusal it must supply an answer and correct the cause within 30 days of receipt. A person may supply the answer. Refusal alone does not prove training.
+A rights holder may give written notice of any violation. If the responsible party fails to cure within 30 days of receiving notice, its training permission under this license for the affected Work terminates automatically and is restored upon cure. Existing duties to answer, preserve evidence, review and cure survive. Compliant downstream parties retain their rights.
+
+8. Disclaimer and text
+The Work is provided as is, without any express or implied warranty, including merchantability, fitness for a particular purpose or noninfringement. To the fullest extent permitted by law, authors and copyright holders are not liable for any claim, damages or other liability arising from the Work, its use or other dealings in it, in contract, tort or otherwise.
+If a term is invalid, the remaining independently enforceable terms survive. The Chinese text controls. Anyone may freely copy, translate, modify and share this license text. Modified terms must use a different name and identifier.

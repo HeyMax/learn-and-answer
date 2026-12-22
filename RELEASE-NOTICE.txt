@@ -1,0 +1,18 @@
+Release notice / 版本范围声明
+LicenseRef-LAA-0.1
+
+Copyright (c) <YEAR> <RIGHTS HOLDER>
+Project / 项目  ______________________
+Revision or artifact / 版本、提交或制品  ______________________
+Effective date / 生效日期  ______________________
+Included files / 纳入范围  ______________________
+Third-party and excluded material / 排除项  ______________________
+Terms and version / 正文与版本  ______________________
+Acceptance channel / 明示接受方式  ______________________
+Private notice address / 非公开材料接收渠道  ______________________
+
+Before relying on these terms for training, read §§2–7, expressly accept and retain a record. Actual use for training triggers answer, verification and onward-transfer obligations. An uncured violation can end training permission for this work.
+
+使用本授权开展训练前请阅读第二至七条，明示接受并留证。实际训练会触发答复、核验和下游传递义务。逾期未改的违反行为可能导致失去对本作品的训练授权。
+
+This blank form does not designate any release. 空白模板不指定任何实际项目。
